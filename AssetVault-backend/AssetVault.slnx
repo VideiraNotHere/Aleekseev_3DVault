@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AssetVault.Api/AssetVault.Api.csproj" />
+  <Project Path="AssetVault.Tests/AssetVault.Tests.csproj" />
+</Solution>

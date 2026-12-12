@@ -1,0 +1,8 @@
+bin/
+obj/
+node_modules/
+dist/
+AssetVault-backend/AssetVault.Api/storage/
+*.user
+.vs/
+__pycache__/
